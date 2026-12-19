@@ -375,4 +375,8 @@ footer p {
     .contact-container {
         grid-template-columns: 1fr;
     }
+    .project-card, .skill-card {
+        max-width: 100%;
+        overflow: hidden;
+    }
 }
